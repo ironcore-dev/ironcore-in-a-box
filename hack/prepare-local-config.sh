@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# SPDX-FileCopyrightText: SAP SE or an SAP affiliate company and IronCore contributors
+# SPDX-FileCopyrightText: Contributors to the IronCore project
 # SPDX-License-Identifier: Apache-2.0
 
 # Prepares a writable copy of base/ and cluster/ under .tmp/config/ and runs
