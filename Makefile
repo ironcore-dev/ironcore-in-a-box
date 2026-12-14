@@ -9,7 +9,7 @@ GOARCH  := $(shell go env GOARCH)
 GOOS    := $(shell go env GOOS)
 
 # Instead of using kindest/node:v1.32.0 we use our own image with the necessary tools installed
-KIND_IMAGE := ghcr.io/ironcore-dev/kind-node:latest
+KIND_IMAGE ?= ghcr.io/ironcore-dev/kind-node:latest
 
 # Configure the kind cluster name
 KIND_CLUSTER_NAME ?= ironcore-in-a-box
@@ -214,8 +214,8 @@ $(error no docker or podman found, exiting...)
 endif
 
 ## Tool Versions
-KUBECTL_VERSION ?= v1.36.4
-KIND_VERSION ?= v0.32.0
+KUBECTL_VERSION ?= v1.36.8
+KIND_VERSION ?= v0.33.0
 CMCTL_VERSION ?= latest
 ADDLICENSE_VERSION ?= v1.1.1
 
