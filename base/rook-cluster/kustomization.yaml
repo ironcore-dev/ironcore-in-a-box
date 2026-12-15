@@ -4,5 +4,5 @@ kind: Kustomization
 resources:
   - cluster.yaml
   - pool-builtin-mgr.yaml
-  - https://raw.githubusercontent.com/rook/rook/v1.18.9/deploy/examples/headless-mon-service.yaml
-  - https://raw.githubusercontent.com/rook/rook/v1.18.9/deploy/examples/toolbox.yaml
+  - https://raw.githubusercontent.com/rook/rook/v1.19.11/deploy/examples/headless-mon-service.yaml
+  - https://raw.githubusercontent.com/rook/rook/v1.19.11/deploy/examples/toolbox.yaml
