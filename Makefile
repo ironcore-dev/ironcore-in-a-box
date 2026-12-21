@@ -216,7 +216,7 @@ endif
 ## Tool Versions
 KUBECTL_VERSION ?= v1.36.8
 KIND_VERSION ?= v0.33.0
-CMCTL_VERSION ?= latest
+CMCTL_VERSION ?= v2.6.2
 ADDLICENSE_VERSION ?= v1.1.1
 
 .PHONY: cmctl
